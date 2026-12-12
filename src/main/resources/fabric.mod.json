@@ -1,0 +1,26 @@
+{
+  "schemaVersion": 1,
+  "id": "rtp-world",
+  "version": "${version}",
+  "name": "Rtp world",
+  "description": "Adds the /rtp command to single-player worlds",
+  "authors": ["MeiMod"],
+  "contact": { "homepage": "https://modrinth.com/user/MeiMod" },
+  "license": "MIT",
+  "icon": "assets/rtp-world/icon.png",
+  "environment": "*",
+  "entrypoints": {
+    "main": ["com.example.rtp.RtpWorld"],
+    "client": ["com.example.rtp.client.RtpWorldClient"]
+  },
+  "mixins": [
+    "rtp-world.mixins.json",
+    { "config": "rtp-world.client.mixins.json", "environment": "client" }
+  ],
+  "depends": {
+    "fabricloader": ">=0.16.14",
+    "minecraft": "~1.20.1",
+    "java": ">=17",
+    "fabric-api": "*"
+  }
+}
