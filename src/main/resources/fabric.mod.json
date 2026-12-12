@@ -5,7 +5,11 @@
   "name": "Rtp world",
   "description": "Adds the /rtp command to single-player worlds",
   "authors": ["MeiMod"],
-  "contact": { "homepage": "https://modrinth.com/user/MeiMod" },
+  "contact": {
+    "homepage": "https://modrinth.com",
+    "sources": "https://github.com"
+  },
+
   "license": "MIT",
   "icon": "assets/rtp-world/icon.png",
   "environment": "*",
