@@ -6,8 +6,8 @@
   "description": "Adds the /rtp command to single-player worlds",
   "authors": ["MeiMod"],
   "contact": {
-    "homepage": "https://modrinth.com",
-    "sources": "https://github.com"
+    "homepage": "https://modrinth.com/user/MeiMod",
+    "sources": "https://github.com/MeiMod/Rtp-world"
   },
 
   "license": "MIT",
